@@ -29,6 +29,6 @@ async function runFileCrud() {
   } catch (error) {
     console.error("File operation error:", error.message);
   }
-}
+};
 
 runFileCrud();
